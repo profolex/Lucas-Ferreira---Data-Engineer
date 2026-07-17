@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Ferreira | Senior Data Engineer Portfolio</title>
+  <meta name="description" content="Professional portfolio of Lucas Ferreira, Senior Data Engineer. Designing, building, and optimizing dependable data pipelines and warehouse systems.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Glowing Elements -->
+  <div class="glow-backdrop glow-blue"></div>
+  <div class="glow-backdrop glow-teal"></div>
+
+  <!-- ==========================================================================
+       1) STICKY NAVIGATION
+       ========================================================================== -->
+  <header id="header">
+    <a href="#" class="logo">LF<span>.</span></a>
+    
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+      <i data-lucide="menu"></i>
+    </button>
+    
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    
+    <div class="header-cta">
+      <a href="assets/Lucas_Ferreira_Resume.pdf" class="btn btn-secondary" download="Lucas_Ferreira_Resume.pdf">
+        <i data-lucide="download"></i> Download Resume
+      </a>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       2) HERO SECTION
+       ========================================================================== -->
+  <section class="section hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content reveal">
+        <div class="hero-meta">
+          <span class="location"><i data-lucide="map-pin"></i> São Paulo, Brazil</span>
+          <span class="status"><span class="status-dot pulsing"></span> Pipeline Status: Active</span>
+        </div>
+        
+        <h1 class="hero-name">Lucas Ferreira</h1>
+        <div class="hero-role">Data Engineer</div>
+        
+        <p class="hero-tagline">
+          Building dependable data pipelines that keep analytics, reporting, and products moving smoothly.
+        </p>
+        
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore Data Projects <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="assets/Lucas_Ferreira_Resume.pdf" class="btn btn-secondary" download="Lucas_Ferreira_Resume.pdf">
+            <i data-lucide="download"></i> Download Resume
+          </a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">6+</span>
+            <span class="stat-label">Years in Data Eng.</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">18</span>
+            <span class="stat-label">Pipelines Optimized</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">41%</span>
+            <span class="stat-label">Refresh Delay Reduction</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-avatar-wrapper reveal">
+        <div class="avatar-hud-outer"></div>
+        <div class="avatar-hud"></div>
+        <div class="avatar-frame">
+          <div class="avatar-inner">
+            <!-- Professional avatar of Lucas from Unsplash -->
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop" alt="Lucas Ferreira, Data Engineer portrait" loading="eager">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3) ABOUT SECTION
+       ========================================================================== -->
+  <section class="section about" id="about">
+    <div class="section-header reveal">
+      <span class="section-label">System Overview</span>
+      <h2 class="section-title">About Me</h2>
+    </div>
+    
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          Lucas Ferreira is a data engineer who designs and maintains the systems that move data from source to insight. He focuses on reliability, scalability, and consistency so that analytics teams can trust the numbers they work with every day.
+        </p>
+        <p>
+          His work includes ETL development, warehouse organization, data quality checks, and workflow automation. Lucas enjoys improving data infrastructure behind the scenes and collaborating with analysts, product teams, and stakeholders to ensure information flows cleanly and on time.
+        </p>
+      </div>
+      
+      <div class="about-strengths reveal">
+        <h3 class="strengths-title"><i data-lucide="cpu"></i> Core Strengths</h3>
+        <div class="strengths-list">
+          <div class="strength-item">
+            <i data-lucide="git-merge"></i>
+            <span>ETL/ELT development</span>
+          </div>
+          <div class="strength-item">
+            <i data-lucide="shield-check"></i>
+            <span>Data pipeline reliability</span>
+          </div>
+          <div class="strength-item">
+            <i data-lucide="layout-grid"></i>
+            <span>Warehouse modeling</span>
+          </div>
+          <div class="strength-item">
+            <i data-lucide="check-square"></i>
+            <span>Data quality assurance</span>
+          </div>
+          <div class="strength-item">
+            <i data-lucide="refresh-cw"></i>
+            <span>Workflow automation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4) SKILLS SECTION
+       ========================================================================== -->
+  <section class="section skills" id="skills">
+    <div class="section-header reveal">
+      <span class="section-label">Technology Stack</span>
+      <h2 class="section-title">Skills & Tools</h2>
+    </div>
+    
+    <div class="skills-grid">
+      <div class="skills-tools-block reveal">
+        <h3 class="skills-subtitle"><i data-lucide="terminal"></i> Core Tools</h3>
+        <div class="tools-grid">
+          <div class="tool-card active-pipeline">
+            <i data-lucide="code-2"></i>
+            <span class="tool-name">Python</span>
+          </div>
+          <div class="tool-card active-pipeline">
+            <i data-lucide="database"></i>
+            <span class="tool-name">SQL</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="git-branch"></i>
+            <span class="tool-name">Airflow</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="git-commit"></i>
+            <span class="tool-name">dbt</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="server"></i>
+            <span class="tool-name">Snowflake</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="table-2"></i>
+            <span class="tool-name">BigQuery</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="cloud"></i>
+            <span class="tool-name">AWS</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="box"></i>
+            <span class="tool-name">Docker</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="network"></i>
+            <span class="tool-name">Data Warehousing</span>
+          </div>
+          <div class="tool-card">
+            <i data-lucide="workflow"></i>
+            <span class="tool-name">Orchestration</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="strengths-cards-block reveal">
+        <h3 class="skills-subtitle"><i data-lucide="activity"></i> Strengths & Practices</h3>
+        <div class="strengths-grid">
+          <div class="strength-card">
+            <div class="strength-card-header">
+              <span class="strength-card-icon"><i data-lucide="gauge"></i></span>
+              <h4 class="strength-card-title">Pipeline monitoring</h4>
+            </div>
+            <p class="strength-card-text">Developing health indicators, metrics, and alerting to proactively identify and resolve bottlenecks or ingestion failures.</p>
+          </div>
+          
+          <div class="strength-card">
+            <div class="strength-card-header">
+              <span class="strength-card-icon"><i data-lucide="table"></i></span>
+              <h4 class="strength-card-title">Schema design</h4>
+            </div>
+            <p class="strength-card-text">Designing optimized Kimball dimensional models, Star Schemas, and wide denormalized analytics tables.</p>
+          </div>
+          
+          <div class="strength-card">
+            <div class="strength-card-header">
+              <span class="strength-card-icon"><i data-lucide="layers"></i></span>
+              <h4 class="strength-card-title">Batch processing</h4>
+            </div>
+            <p class="strength-card-text">Building daily, weekly, or hourly pipelines that process millions of rows cleanly using dbt, Python, and SQL.</p>
+          </div>
+          
+          <div class="strength-card">
+            <div class="strength-card-header">
+              <span class="strength-card-icon"><i data-lucide="binary"></i></span>
+              <h4 class="strength-card-title">Data validation</h4>
+            </div>
+            <p class="strength-card-text">Enforcing data quality checks, null/duplicate/uniqueness checks, and schema validation throughout the ingestion pipeline.</p>
+          </div>
+          
+          <div class="strength-card">
+            <div class="strength-card-header">
+              <span class="strength-card-icon"><i data-lucide="zap"></i></span>
+              <h4 class="strength-card-title">Warehouse optimization</h4>
+            </div>
+            <p class="strength-card-text">Managing warehouse computing credits, query optimization, clustering keys, and partitions to reduce cloud compute costs.</p>
+          </div>
+
+          <div class="strength-card">
+            <div class="strength-card-header">
+              <span class="strength-card-icon"><i data-lucide="trending-up"></i></span>
+              <h4 class="strength-card-title">Analytics enablement</h4>
+            </div>
+            <p class="strength-card-text">Collaborating with analytics managers and business intelligence teams to deploy reliable BI dashboards and report bases.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5) EXPERIENCE SECTION
+       ========================================================================== -->
+  <section class="section experience" id="experience">
+    <div class="section-header reveal">
+      <span class="section-label">Deployment Log</span>
+      <h2 class="section-title">Professional Experience</h2>
+    </div>
+    
+    <div class="experience-timeline">
+      
+      <!-- Experience 1 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-node"></div>
+        <div class="timeline-meta">
+          <span class="timeline-date">Jan 2022 – Present</span>
+          <span class="timeline-company">Riverline Data Systems</span>
+          <span class="timeline-location"><i data-lucide="map-pin"></i> São Paulo, Brazil</span>
+        </div>
+        <h3 class="timeline-title">Senior Data Engineer</h3>
+        <div class="timeline-desc">
+          <ul class="timeline-bullets">
+            <li>Built and maintained pipelines that supported reporting, forecasting, and product analytics across multiple business units.</li>
+            <li>Improved refresh reliability by introducing automated checks and retry logic, reducing delays by 41%.</li>
+            <li>Partnered with analysts and platform teams to improve warehouse structure and table organization.</li>
+            <li>Documented data flows and dependencies to make systems easier to maintain and scale.</li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Experience 2 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-node"></div>
+        <div class="timeline-meta">
+          <span class="timeline-date">May 2018 – Dec 2021</span>
+          <span class="timeline-company">Atlas Commerce Tech</span>
+          <span class="timeline-location"><i data-lucide="map-pin"></i> Campinas, Brazil</span>
+        </div>
+        <h3 class="timeline-title">Data Engineer</h3>
+        <div class="timeline-desc">
+          <ul class="timeline-bullets">
+            <li>Developed ETL jobs for sales, operations, and customer datasets.</li>
+            <li>Supported warehouse migration work and helped improve query performance for recurring reports.</li>
+            <li>Implemented validation steps that reduced downstream data issues and improved trust in reporting outputs.</li>
+            <li>Worked closely with analysts to understand data consumption patterns and optimize pipeline design.</li>
+          </ul>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6) PROJECTS SECTION
+       ========================================================================== -->
+  <section class="section projects" id="projects">
+    <div class="section-header reveal">
+      <span class="section-label">Executables</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+    
+    <div class="projects-grid">
+      
+      <!-- Project 1 -->
+      <div class="project-card reveal" data-project-id="1">
+        <div class="project-header">
+          <span class="project-server-label"><i data-lucide="terminal"></i> MODULE_01</span>
+          <span class="project-status"><span class="status-dot pulsing"></span> SUCCESS</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">StreamFlow ETL Suite</h3>
+          <p class="project-desc">
+            Created a modular pipeline suite for ingesting and transforming business data from multiple source systems.
+          </p>
+          <div class="project-impact">
+            <div class="project-impact-label">Impact Metric</div>
+            <div class="project-impact-value">Improved reliability and reduced manual intervention during scheduled runs.</div>
+          </div>
+        </div>
+        <div class="project-footer">
+          <span class="chip">Python</span>
+          <span class="chip">Airflow</span>
+          <span class="chip">SQL</span>
+        </div>
+        
+        <!-- Console Hover Overlay -->
+        <div class="project-console-overlay">
+          <div class="console-header">
+            <span class="console-title">streamflow_etl.sh</span>
+            <span class="console-tag">v2.4.1</span>
+          </div>
+          <div class="console-logs">
+            <div class="console-log-line info">Loading airflow plugins...</div>
+            <div class="console-log-line info">Connecting to data sources (API & DB)...</div>
+            <div class="console-log-line info">Extracting raw transactions (1,245,670 rows)</div>
+            <div class="console-log-line info">Executing PySpark processing stream</div>
+            <div class="console-log-line info">Running Schema Check validation...</div>
+            <div class="console-log-line success">Schema check: PASSED</div>
+            <div class="console-log-line info">Loading batch chunk: 100% complete</div>
+            <div class="console-log-line success">ETL Run: Completed in 2.45s</div>
+          </div>
+          <div class="console-header">
+            <span>RUNS: DAILY</span>
+            <span class="console-title">READY</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 2 -->
+      <div class="project-card reveal" data-project-id="2">
+        <div class="project-header">
+          <span class="project-server-label"><i data-lucide="terminal"></i> MODULE_02</span>
+          <span class="project-status"><span class="status-dot pulsing"></span> SUCCESS</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Lakehouse Cleanup Initiative</h3>
+          <p class="project-desc">
+            Refactored warehouse models and standardized naming conventions for core reporting tables.
+          </p>
+          <div class="project-impact">
+            <div class="project-impact-label">Impact Metric</div>
+            <div class="project-impact-value">Simplified analytics access and improved maintainability for downstream users.</div>
+          </div>
+        </div>
+        <div class="project-footer">
+          <span class="chip">dbt</span>
+          <span class="chip">Snowflake</span>
+          <span class="chip">Data Warehousing</span>
+        </div>
+        
+        <!-- Console Hover Overlay -->
+        <div class="project-console-overlay">
+          <div class="console-header">
+            <span class="console-title">dbt run --select cleanup</span>
+            <span class="console-tag">dbt-core</span>
+          </div>
+          <div class="console-logs">
+            <div class="console-log-line info">Compiling dbt models...</div>
+            <div class="console-log-line info">Found 18 models, 44 tests, 8 seeds</div>
+            <div class="console-log-line info">Running model: stg_sales... [OK in 1.4s]</div>
+            <div class="console-log-line info">Running model: fct_orders... [OK in 3.1s]</div>
+            <div class="console-log-line info">Running model: dim_customers... [OK in 2.2s]</div>
+            <div class="console-log-line info">Running tests on refactored schemas...</div>
+            <div class="console-log-line success">All tests PASSED (44 of 44)</div>
+            <div class="console-log-line success">Database rebuild: SUCCESS</div>
+          </div>
+          <div class="console-header">
+            <span>RUNS: ON COMPILE</span>
+            <span class="console-title">STABLE</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 3 -->
+      <div class="project-card reveal" data-project-id="3">
+        <div class="project-header">
+          <span class="project-server-label"><i data-lucide="terminal"></i> MODULE_03</span>
+          <span class="project-status"><span class="status-dot pulsing"></span> SUCCESS</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">QualityCheck Monitor</h3>
+          <p class="project-desc">
+            Built a monitoring workflow to flag missing records, duplicate rows, and schema changes.
+          </p>
+          <div class="project-impact">
+            <div class="project-impact-label">Impact Metric</div>
+            <div class="project-impact-value">Reduced data quality incidents and improved confidence in weekly reporting.</div>
+          </div>
+        </div>
+        <div class="project-footer">
+          <span class="chip">BigQuery</span>
+          <span class="chip">Python</span>
+          <span class="chip">Docker</span>
+        </div>
+        
+        <!-- Console Hover Overlay -->
+        <div class="project-console-overlay">
+          <div class="console-header">
+            <span class="console-title">docker compose up monitor</span>
+            <span class="console-tag">Docker Engine</span>
+          </div>
+          <div class="console-logs">
+            <div class="console-log-line info">Initializing container check_runner...</div>
+            <div class="console-log-line info">Connecting BigQuery client...</div>
+            <div class="console-log-line info">Running Duplicate Check (sales_reporting)</div>
+            <div class="console-log-line success">Duplicates: 0 rows found</div>
+            <div class="console-log-line info">Running Null Value Check (customer_id)</div>
+            <div class="console-log-line success">Null elements: 0%</div>
+            <div class="console-log-line info">Checking Schema Drift detector...</div>
+            <div class="console-log-line success">Drift check: NO DRIFT DETECTED</div>
+          </div>
+          <div class="console-header">
+            <span>RUNS: HOURLY</span>
+            <span class="console-title">MONITORING</span>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7) CERTIFICATIONS & EDUCATION SECTION
+       ========================================================================== -->
+  <section class="section certifications" id="certifications">
+    <div class="section-header reveal">
+      <span class="section-label">Verification Logs</span>
+      <h2 class="section-title">Education & Certifications</h2>
+    </div>
+    
+    <div class="cert-edu-grid">
+      
+      <!-- Education -->
+      <div class="cert-edu-block reveal">
+        <h3 class="skills-subtitle"><i data-lucide="graduation-cap"></i> Education</h3>
+        <div class="edu-card">
+          <div class="edu-card-icon">
+            <i data-lucide="university"></i>
+          </div>
+          <div class="edu-card-content">
+            <h4 class="edu-card-title">B.Sc. in Information Systems</h4>
+            <span class="edu-card-institution">University of São Paulo</span>
+            <span class="edu-card-meta">São Paulo, Brazil</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Certifications -->
+      <div class="cert-edu-block reveal">
+        <h3 class="skills-subtitle"><i data-lucide="award"></i> Certifications</h3>
+        
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <i data-lucide="cloud-lightning"></i>
+          </div>
+          <div class="cert-card-content">
+            <h4 class="cert-card-title">Google Cloud Professional Data Engineer</h4>
+            <span class="cert-card-issuer">Google Cloud</span>
+          </div>
+        </div>
+        
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <i data-lucide="file-check-2"></i>
+          </div>
+          <div class="cert-card-content">
+            <h4 class="cert-card-title">dbt Fundamentals Certification</h4>
+            <span class="cert-card-issuer">dbt Labs</span>
+          </div>
+        </div>
+        
+        <div class="cert-card">
+          <div class="cert-card-icon">
+            <i data-lucide="database-backup"></i>
+          </div>
+          <div class="cert-card-content">
+            <h4 class="cert-card-title">AWS Certified Data Analytics – Specialty</h4>
+            <span class="cert-card-issuer">Amazon Web Services</span>
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8) TESTIMONIALS & HIGHLIGHTS SECTION
+       ========================================================================== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="section-header reveal">
+      <span class="section-label">Peer Reviews</span>
+      <h2 class="section-title">Testimonials & Highlights</h2>
+    </div>
+    
+    <div class="testimonials-grid">
+      
+      <!-- Testimonials -->
+      <div class="testimonials-block reveal">
+        
+        <div class="testimonial-card">
+          <p class="testimonial-quote">
+            “Lucas makes complex data systems dependable and easy for the rest of the team to use.”
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-author-info">
+              <span class="testimonial-author-name">Analytics Manager</span>
+              <span class="testimonial-author-role">Fictional Partner Co.</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <p class="testimonial-quote">
+            “He has a calm, structured approach that keeps data operations running smoothly.”
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-author-info">
+              <span class="testimonial-author-name">Data Platform Lead</span>
+              <span class="testimonial-author-role">Fictional Tech Labs</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+      <!-- Highlights -->
+      <div class="highlights-block reveal">
+        <h3 class="skills-subtitle"><i data-lucide="sparkles"></i> Highlights</h3>
+        
+        <div class="highlight-card">
+          <div class="highlight-icon-wrapper">
+            <i data-lucide="brain"></i>
+          </div>
+          <div class="highlight-content">
+            <h4 class="highlight-card-title">Strong Engineering Discipline</h4>
+            <p class="highlight-card-text">Maintains clear naming conventions, comprehensive documentation, and structured testing methodologies alongside commercial awareness.</p>
+          </div>
+        </div>
+        
+        <div class="highlight-card">
+          <div class="highlight-icon-wrapper">
+            <i data-lucide="help-circle"></i>
+          </div>
+          <div class="highlight-content">
+            <h4 class="highlight-card-title">Multi-role Adaptability</h4>
+            <p class="highlight-card-text">Comfortable aligning systems to support both analytical reports (BI) and complex operational dashboard triggers.</p>
+          </div>
+        </div>
+        
+        <div class="highlight-card">
+          <div class="highlight-icon-wrapper">
+            <i data-lucide="heart-handshake"></i>
+          </div>
+          <div class="highlight-content">
+            <h4 class="highlight-card-title">Quality & Reliability Focus</h4>
+            <p class="highlight-card-text">Believer in data testing at source, schema drift notifications, and self-healing pipelines with zero data loss policies.</p>
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9) CONTACT SECTION
+       ========================================================================== -->
+  <section class="section contact" id="contact">
+    <div class="section-header reveal">
+      <span class="section-label">Connection String</span>
+      <h2 class="section-title">Contact Me</h2>
+    </div>
+    
+    <div class="contact-grid">
+      
+      <div class="contact-info-block reveal">
+        <p class="contact-intro">
+          Interested in improving data availability, scaling analytical systems, or discussing robust pipeline orchestration? Drop a line here.
+        </p>
+        
+        <div class="contact-methods">
+          <a href="mailto:lucas.ferreira@fictionaldomain.com" class="contact-item">
+            <span class="contact-icon"><i data-lucide="mail"></i></span>
+            <div class="contact-details">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">lucas.ferreira@fictionaldomain.com</span>
+            </div>
+          </a>
+          
+          <a href="https://linkedin.com/in/lucas-ferreira-demo" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon"><i data-lucide="linkedin"></i></span>
+            <div class="contact-details">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/lucas-ferreira-demo</span>
+            </div>
+          </a>
+          
+          <a href="https://github.com/lucasferreira-demo" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon"><i data-lucide="github"></i></span>
+            <div class="contact-details">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/lucasferreira-demo</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Contact Form -->
+      <div class="contact-form-container reveal">
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="form-name">Full Name</label>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="form-email">Email Address</label>
+              <input type="email" id="form-email" class="form-input" placeholder="e.g. jane@domain.com" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-company">Company</label>
+            <input type="text" id="form-company" class="form-input" placeholder="e.g. Acme Corporation" required>
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" class="form-input" placeholder="Explain your data pipeline or system architectural needs..." required></textarea>
+          </div>
+          
+          <div class="form-submit-wrapper">
+            <button type="submit" class="btn btn-primary" id="form-submit-btn">
+              Discuss Data Infrastructure <i data-lucide="send"></i>
+            </button>
+          </div>
+          
+          <!-- Success Status -->
+          <div class="form-status" id="form-status"></div>
+        </form>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10) FOOTER
+       ========================================================================== -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">LF<span>.</span></div>
+      <div class="footer-copy">
+        &copy; 2026 Lucas Ferreira. All rights reserved.
+      </div>
+      <div class="footer-disclaimer">
+        Fictional demo portfolio website for showcase purposes only.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icon Loader -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
